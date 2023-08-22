@@ -35,11 +35,11 @@ Single Access control group for private data
 - SPTPOL_SZ_090GHz_HiPS
 - SPTPOL_SZ_150GHz_HiPS
 - DES-DR2
+- DECaPS-DR2
 - sz_test-HiPSCat
 
 # Private HiPS maps
 
-- DECaPS-DR2
 - delveNGC55HiPS
 - NGC55_tiles_input
 - SPT_galactic_coadd_090GHz_HiPS
