@@ -69,3 +69,12 @@ The public instance will:
 
 1. Add two new top-level mappings `skyviewerpublic` and `skyviewerprivate` in `apps/spt3g/values.yaml`, overriding the relevant parameters found in `skyviewer`.
 2. Duplicate `apps/spt3g/templates/skyviewer.yaml` ArgoCD Application manifest and modify the two copies to deploy the two Skyviewer instances with app names `skyviewer-public` and `skyviewer-private`.
+
+# Activity log
+
+## 2023/08/23
+
+- As of [this commit](https://gitlab.com/spt3g/kubernetes/-/commit/c32cd3728f287072e3d28517db975f971a3fa1a4), there are now two instances of Skyviewer running: public and private. The root of the map views are
+  - https://skyviewer.ncsa.illinois.edu/map/public
+  - https://skyviewer.ncsa.illinois.edu/map/private
+  where the main view is at https://skyviewer.ncsa.illinois.edu/map/public/main
